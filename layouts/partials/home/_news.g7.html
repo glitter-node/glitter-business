@@ -1,0 +1,20 @@
+<partial description="Latest notice posts with empty fallback">
+  <div data-ref="home_news" class="gb-section gb-news">
+    <div class="gb-section-heading">
+      <span class="gb-section-label">$t:home.news.label</span>
+      <h2 class="gb-section-title">$t:home.news.title</h2>
+      <a href="/news" class="gb-section-action">$t:home.news.more</a>
+    </div>
+    <div data-if="{{(home_news_posts?.data ?? []).length > 0}}" data-each="post in {{(home_news_posts?.data ?? []).slice(0, 3)}}" class="gb-news-list gb-home-news-list">
+      <div class="gb-news-item">
+        <span class="gb-news-date" title="{{post?.created_at ?? ''}}">{{post?.created_at_formatted ?? ''}}</span>
+        <p class="gb-news-item-title">{{post?.title ?? ''}}</p>
+      </div>
+    </div>
+    <div data-if="{{(home_news_posts?.data ?? []).length === 0 &amp;&amp; !home_news_posts?.loading}}" class="gb-news-empty">
+      <span class="gb-news-empty-label">$t:home.news.empty.label</span>
+      <p class="gb-news-empty-title">$t:home.news.empty.title</p>
+      <p class="gb-item-summary">$t:home.news.empty.description</p>
+    </div>
+  </div>
+</partial>

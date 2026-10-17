@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Glitter Editorial</title>
+  <desc id="desc">Minimal editorial magazine cover with a bold headline, feature image, and balanced text columns.</desc>
+  <rect width="512" height="512" rx="104" fill="#18252B"/>
+  <rect x="94" y="66" width="324" height="380" rx="12" fill="#F6F1E8"/>
+  <rect x="120" y="94" width="272" height="5" rx="2.5" fill="#18252B"/>
+  <rect x="120" y="114" width="70" height="8" rx="4" fill="#C96B4C"/>
+  <rect x="120" y="144" width="218" height="24" rx="3" fill="#18252B"/>
+  <rect x="120" y="177" width="168" height="24" rx="3" fill="#18252B"/>
+  <rect x="120" y="218" width="272" height="116" rx="4" fill="#D5D9D1"/>
+  <path d="M120 334V301L187 253L237 287L302 235L392 307V334Z" fill="#9DAFA7"/>
+  <circle cx="337" cy="251" r="17" fill="#C96B4C"/>
+  <rect x="120" y="352" width="125" height="7" rx="3.5" fill="#18252B"/>
+  <rect x="120" y="368" width="125" height="5" rx="2.5" fill="#A2AAA7"/>
+  <rect x="120" y="381" width="109" height="5" rx="2.5" fill="#A2AAA7"/>
+  <rect x="267" y="352" width="125" height="7" rx="3.5" fill="#18252B"/>
+  <rect x="267" y="368" width="125" height="5" rx="2.5" fill="#A2AAA7"/>
+  <rect x="267" y="381" width="99" height="5" rx="2.5" fill="#A2AAA7"/>
+  <rect x="120" y="412" width="272" height="2" fill="#18252B"/>
+</svg>

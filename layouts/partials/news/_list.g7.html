@@ -1,0 +1,20 @@
+<partial description="Notice-backed news list with empty fallback">
+  <div data-ref="news_list" class="gb-news-page-section">
+    <div class="gb-section-heading">
+      <span class="gb-section-label">$t:news.list.label</span>
+      <h2 class="gb-section-title">$t:news.list.title</h2>
+      <p class="gb-section-description">$t:news.list.description</p>
+    </div>
+    <div data-if="{{(news_posts?.data ?? []).length > 0}}" data-each="post in {{news_posts?.data ?? []}}" class="gb-news-list">
+      <div class="gb-news-item">
+        <span class="gb-news-date" title="{{post?.created_at ?? ''}}">{{post?.created_at_formatted ?? ''}}</span>
+        <p class="gb-news-item-title">{{post?.title ?? ''}}</p>
+      </div>
+    </div>
+    <div data-if="{{(news_posts?.data ?? []).length === 0 &amp;&amp; !news_posts?.loading}}" class="gb-news-empty gb-news-page-empty">
+      <span class="gb-news-empty-label">$t:news.empty.label</span>
+      <p class="gb-news-empty-title">$t:news.empty.title</p>
+      <p class="gb-item-summary">$t:news.empty.description</p>
+    </div>
+  </div>
+</partial>
